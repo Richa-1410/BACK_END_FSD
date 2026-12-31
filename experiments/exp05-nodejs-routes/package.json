@@ -1,0 +1,9 @@
+{
+  "name": "exp05-nodejs-routes",
+  "version": "1.0.0",
+  "description": "Experiment 5: Handle GET, POST, PUT, DELETE routes in Node.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
