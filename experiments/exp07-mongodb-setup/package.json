@@ -1,0 +1,12 @@
+{
+  "name": "exp07-mongodb-setup",
+  "version": "1.0.0",
+  "description": "Experiment 7: Connect to MongoDB (local or Atlas) and create studentDB.students",
+  "type": "module",
+  "scripts": {
+    "start": "node setup.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.10.0"
+  }
+}
