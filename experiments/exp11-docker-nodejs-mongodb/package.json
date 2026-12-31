@@ -1,0 +1,14 @@
+{
+  "name": "exp11-docker-nodejs-mongodb",
+  "version": "1.0.0",
+  "description": "Experiment 11: Dockerized Node.js + MongoDB application",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongodb": "^6.10.0"
+  }
+}
