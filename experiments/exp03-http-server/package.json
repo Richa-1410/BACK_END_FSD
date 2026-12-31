@@ -1,0 +1,9 @@
+{
+  "name": "exp03-http-server",
+  "version": "1.0.0",
+  "description": "Experiment 3: Basic HTTP server using http.createServer()",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
