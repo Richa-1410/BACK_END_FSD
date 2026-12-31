@@ -1,0 +1,12 @@
+{
+  "name": "exp01-events-and-event-loop",
+  "version": "1.0.0",
+  "description": "Experiment 1: Custom EventEmitter, DOM-like event simulation, and Event Loop visualization",
+  "type": "module",
+  "scripts": {
+    "part1": "node 1_custom_event_emitter.js",
+    "part2": "node 2_dom_like_events.js",
+    "part3": "node 3_event_loop_visualization.js",
+    "start": "node 1_custom_event_emitter.js && node 2_dom_like_events.js && node 3_event_loop_visualization.js"
+  }
+}
